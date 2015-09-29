@@ -42,5 +42,5 @@
   * ```sudo chmod a+w media```
 5. Link the www directory to the vic-ca directory with the following:
   * ```ln -s /opt/vic-ca/ /var/www/html/ca15```
-6. Ensure you can access the Collective Access page in a browser at the url http://\<your-ip\>/ca15/
+6. Ensure you can load Collective Access at the url ```http://<your-ip>/ca15/```
 
