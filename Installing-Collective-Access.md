@@ -1,4 +1,4 @@
-## 1. Install dependencies
+# 1. Install dependencies
 1. SSH into the server and navigate to the root directory with ```cd /```
 2. ```sudo apt-get update```
 3. ```sudo apt-get install apache2```
