@@ -28,3 +28,9 @@
 
 ## Set up Collective Access
 1. Enter the vic-ca directory with ```cd /opt/vic-ca```
+2. Rename the setup file with ```sudo cp setup.php-dist setup.php```
+3. Open the setup.php file in an editor, e.g. ```sudo nano setup.php``` then update the following fields:
+  * _CA_DB_USER_ => 'ca_user'
+  * _CA_DB_PASSWORD_ => 'ca_password'
+  * _CA_DB_DATABASE_ => 'collectiveaccess'
+  * _CA_ADMIN_EMAIL_ => youremail@example.com
