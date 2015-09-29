@@ -29,13 +29,13 @@
 1. Enter the vic-ca directory with ```cd /opt/vic-ca/```
 2. Rename the setup file with ```sudo cp setup.php-dist setup.php```
 3. Open the setup.php file in an editor, e.g. ```sudo nano setup.php``` then update the following fields:
-  * _CA_DB_USER_ => 'ca_user'
-  * _CA_DB_PASSWORD_ => 'ca_password'
-  * _CA_DB_DATABASE_ => 'collectiveaccess'
-  * _CA_ADMIN_EMAIL_ => youremail@example.com
-  * _CA_ALLOW_INSTALLER_TO_OVERWRITE_EXISTING_INSTALLS_  =>  true
-  * _CA_ALLOW_DRAG_AND_DROP_PROFILE_UPLOAD_IN_INSTALLER_  =>  true
-  * _CA_ENABLE_DEBUG_OUTPUT_  =>  true
+  * ```_CA_DB_USER_``` => ```'ca_user'```
+  * ```_CA_DB_PASSWORD_``` => ```'ca_password'```
+  * ```_CA_DB_DATABASE_``` => ```'collectiveaccess'```
+  * ```_CA_ADMIN_EMAIL_``` => ```youremail@example.com```
+  * ```_CA_ALLOW_INSTALLER_TO_OVERWRITE_EXISTING_INSTALLS_```  =>  ```true```
+  * ```_CA_ALLOW_DRAG_AND_DROP_PROFILE_UPLOAD_IN_INSTALLER_```  =>  ```true```
+  * ```_CA_ENABLE_DEBUG_OUTPUT_```  =>  ```true```
 4. Give write permissions to all users on the following directories:
   * ```sudo chmod a+w app/tmp```
   * ```sudo chmod a+w vendor/ezyang/htmlpurifier/library/HTMLPurifier/DefinitionCache```
@@ -43,4 +43,3 @@
 5. Link the www directory to the vic-ca directory with the following:
   * ```ln -s /opt/vic-ca/ /var/www/html/ca15```
 6. Ensure you can load Collective Access at the url ```http://<your-ip>/ca15/```
-
