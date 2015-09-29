@@ -27,10 +27,22 @@
 2. Clone the repository: ```sudo git clone https://github.com/collectiveaccess/providence.git vic-ca```
 
 ## Set up Collective Access
-1. Enter the vic-ca directory with ```cd /opt/vic-ca```
+1. Enter the vic-ca directory with ```cd /opt/vic-ca/```
 2. Rename the setup file with ```sudo cp setup.php-dist setup.php```
 3. Open the setup.php file in an editor, e.g. ```sudo nano setup.php``` then update the following fields:
   * _CA_DB_USER_ => 'ca_user'
   * _CA_DB_PASSWORD_ => 'ca_password'
   * _CA_DB_DATABASE_ => 'collectiveaccess'
   * _CA_ADMIN_EMAIL_ => youremail@example.com
+  * _CA_ALLOW_INSTALLER_TO_OVERWRITE_EXISTING_INSTALLS_  =>  true
+  * _CA_ALLOW_DRAG_AND_DROP_PROFILE_UPLOAD_IN_INSTALLER_  =>  true
+  * _CA_ENABLE_DEBUG_OUTPUT_  =>  true
+4. Give write permissions to all users on the following directories:
+  * ```sudo chmod a+w app/tmp```
+  * ```sudo chmod a+w vendor/ezyang/htmlpurifier/library/HTMLPurifier/DefinitionCache```
+  * ```sudo chmod a+w media```
+5. Link the www directory to the vic-ca directory with the following:
+  * ```cd /var/www/html/```
+  * ```ln -s /opt/vic-ca/ ca15```
+6. Ensure you can access the Collective Access page in a browser at the url http://<your-ip>/ca15/
+
