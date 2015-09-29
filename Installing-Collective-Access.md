@@ -9,23 +9,23 @@
 7. ```sudo apt-get install ImageMagick```
 8. ```sudo apt-get install exiftool```
 
-## 2. Set up the database
+# 2. Set up the database
 1. Enter the database with ```mysql -u root -p``` and password "root"
 2. Create the database with ```create database collectiveaccess;```
 3. Call ```show databases;``` and ensure that the collectiveaccess database is now listed
 4. Grant privileges to the user with ```grant all on collectiveaccess.* to 'ca_user'@'localhost' identified by 'ca_password';```
 
-## 3. Set up PHP
+# 3. Set up PHP
 1. Open the php.ini file in a text editor, e.g. ```sudo nano /etc/php5/cli/php.ini```
 2. Set the value of ```post_max_size``` to ```100```
 3. Set the value of ```upload_max_filesize``` to ```25```
 4. Set the value of ```memory_limit``` to ```-1``` (no limit)
 
-## 4. Clone the repository
+# 4. Clone the repository
 1. Navigate to the opt directory with ```cd /opt/```
 2. Clone the repository: ```sudo git clone https://github.com/collectiveaccess/providence.git vic-ca```
 
-## 5. Set up Collective Access
+# 5. Set up Collective Access
 1. Enter the vic-ca directory with ```cd /opt/vic-ca/```
 2. Rename the setup file with ```sudo cp setup.php-dist setup.php```
 3. Open the setup.php file in an editor, e.g. ```sudo nano setup.php``` then update the following fields:
