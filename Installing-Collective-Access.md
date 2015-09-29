@@ -42,7 +42,6 @@
   * ```sudo chmod a+w vendor/ezyang/htmlpurifier/library/HTMLPurifier/DefinitionCache```
   * ```sudo chmod a+w media```
 5. Link the www directory to the vic-ca directory with the following:
-  * ```cd /var/www/html/```
-  * ```ln -s /opt/vic-ca/ ca15```
+  * ```ln -s /opt/vic-ca/ /var/www/html/ca15```
 6. Ensure you can access the Collective Access page in a browser at the url http://\<your-ip\>/ca15/
 
