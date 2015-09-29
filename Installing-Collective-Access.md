@@ -1,4 +1,3 @@
-# Instructions for installing vic-ca on a fresh Linux server:
 ## Install dependencies
 1. SSH into the server and navigate to the root directory with ```cd /```
 2. ```sudo apt-get update```
