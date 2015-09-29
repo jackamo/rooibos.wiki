@@ -17,8 +17,14 @@
 4. Grant privileges to the user with ```grant all on collectiveaccess.* to 'ca_user'@'localhost' identified by 'ca_password';```
 
 ## Set up PHP
-1. 
+1. Open the php.ini file in a text editor, e.g. ```sudo nano /etc/php5/cli/php.ini```
+2. Set the value of ```post_max_size``` to ```100```
+3. Set the value of ```upload_max_filesize``` to ```25```
+4. Set the value of ```memory_limit``` to ```-1``` (no limit)
 
 ## Clone the repository
 1. Navigate to the opt directory with ```cd /opt/```
 2. Clone the repository: ```sudo git clone https://github.com/collectiveaccess/providence.git vic-ca```
+
+## Set up Collective Access
+1. Enter the vic-ca directory with ```cd /opt/vic-ca```
