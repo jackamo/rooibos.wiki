@@ -1,5 +1,21 @@
 # Instructions for installing vic-ca on a fresh Linux server:
 ## apt-get all the things
-1. ssh into the server and navigate to the root directory with ```cd /```
+1. SSH into the server and navigate to the root directory with ```cd /```
 2. ```sudo apt-get update```
 3. ```sudo apt-get install apache2```
+3. ```sudo apt-get install php5```
+4. ```sudo apt-get install mysql-client-core-5.5```
+5. ```sudo apt-get install mysql-server-5.5``` and choose the password "root"
+6. ```sudo apt-get install GraphicsMagick```
+7. ```sudo apt-get install ImageMagick```
+8. ```sudo apt-get install exiftool```
+
+## Set up the database
+1. Enter the database with ```mysql -u root -p``` and password "root"
+2. Create the database with ```create database collectiveaccess;```
+3. Call ```show databases;``` and ensure that the collectiveaccess database is now listed
+4. Grant privileges to the user with ```grant all on collectiveaccess.* to 'ca_user'@'localhost' identified by 'ca_password';```
+
+## Clone the repository
+1. Navigate to the opt directory with ```cd /opt/```
+2. Clone the repository: ```sudo git clone https://github.com/collectiveaccess/providence.git vic-ca```
