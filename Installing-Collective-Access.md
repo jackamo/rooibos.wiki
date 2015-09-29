@@ -1,5 +1,5 @@
 # Instructions for installing vic-ca on a fresh Linux server:
-## apt-get all the things
+## Install dependencies
 1. SSH into the server and navigate to the root directory with ```cd /```
 2. ```sudo apt-get update```
 3. ```sudo apt-get install apache2```
@@ -15,6 +15,9 @@
 2. Create the database with ```create database collectiveaccess;```
 3. Call ```show databases;``` and ensure that the collectiveaccess database is now listed
 4. Grant privileges to the user with ```grant all on collectiveaccess.* to 'ca_user'@'localhost' identified by 'ca_password';```
+
+## Set up PHP
+1. 
 
 ## Clone the repository
 1. Navigate to the opt directory with ```cd /opt/```
