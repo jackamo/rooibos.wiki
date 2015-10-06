@@ -1,6 +1,6 @@
 ## 1. Install dependencies
 ### Either batch install:
-```cd / && sudo apt-get update && sudo apt-get install apache2 php5 mysql-client-core-5.5 GraphicsMagick ImageMagick exiftool && sudo apt-get install mysql-server-5.5```
+```cd / && sudo apt-get update && sudo apt-get install apache2 php5 mysql-client-core-5.5 GraphicsMagick ImageMagick exiftool git && sudo apt-get install mysql-server-5.5```
 MySQL is last because it'll ask for a password. We use 'root' by default._
 ### Or go step by step:
 1. SSH into the server and navigate to the root directory with ```cd /```
