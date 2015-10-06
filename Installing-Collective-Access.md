@@ -1,5 +1,5 @@
 # 1. Install dependencies
-_Hint: You can pull several dependencies in one go by concatenating the install commands, e.g. ```cd / && sudo apt-get update && sudo apt-get install apache2 php5 mysql-client-core-5.5 GraphicsMagick ImageMagick exiftool && sudo apt-get install mysql-server-5.5```._
+_Hint: You can pull several dependencies in one go by concatenating the install commands, e.g. ```cd / && sudo apt-get update && sudo apt-get install apache2 php5 mysql-client-core-5.5 GraphicsMagick ImageMagick exiftool && sudo apt-get install mysql-server-5.5```, mysql is last because it'll ask for a password. We use 'root' by default._
 
 1. SSH into the server and navigate to the root directory with ```cd /```
 2. ```sudo apt-get update```
