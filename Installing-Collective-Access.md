@@ -41,13 +41,6 @@ MySQL is last because it'll ask for a password. We use 'root' by default._
   * ```_CA_ALLOW_DRAG_AND_DROP_PROFILE_UPLOAD_IN_INSTALLER_```  =>  ```true```
   * ```_CA_ENABLE_DEBUG_OUTPUT_```  =>  ```true```
 4. Give write permissions to all users on the following directories:
-
-Either individually:
-  * ```sudo chmod a+w app/tmp```
-  * ```sudo chmod a+w vendor/ezyang/htmlpurifier/library/HTMLPurifier/DefinitionCache```
-  * ```sudo chmod a+w media```
-
-Or in bulk:
   * ```sudo chmod a+w app/tmp && sudo chmod a+w vendor/ezyang/htmlpurifier/library/HTMLPurifier/DefinitionCache && sudo chmod a+w media```
 5. Link the www directory to the vic-ca directory with the following:
   * ```sudo ln -s /opt/vic-ca/ /var/www/html/ca15```
