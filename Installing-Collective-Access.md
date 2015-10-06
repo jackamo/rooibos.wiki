@@ -49,3 +49,4 @@ MySQL is last because it'll ask for a password. We use 'root' by default.
 5. Link the www directory to the vic-ca directory with the following:
   * ```sudo ln -s /opt/vic-ca/ /var/www/html/ca15```
 6. Ensure you can load Collective Access at the url ```http://<your-ip>/ca15/```
+7. If you cannot, try turning it off and back on again ```sudo service apache2 restart```
