@@ -25,7 +25,7 @@ MySQL is last because it'll ask for a password. We use 'root' by default._
 3. Set the value of ```upload_max_filesize``` to ```25```
 4. Set the value of ```memory_limit``` to ```-1``` (no limit)
 
-## 4. Clone the repository
+## 4. Clone the repository to ```/opt/```
 1. Navigate to the opt directory with ```cd /opt/```
 2. Clone the repository: ```sudo git clone https://github.com/collectiveaccess/providence.git vic-ca```
 
