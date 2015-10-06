@@ -26,8 +26,8 @@ MySQL is last because it'll ask for a password. We use 'root' by default._
 4. Set the value of ```memory_limit``` to ```-1``` (no limit)
 
 ## 4. Clone the repository to ```/opt/```
-1. Change current directory and clone:
-> ```cd /opt/ && sudo git clone https://github.com/collectiveaccess/providence.git vic-ca```
+1. Change current directory and clone the GitHub repository:
+  * ```cd /opt/ && sudo git clone https://github.com/collectiveaccess/providence.git vic-ca```
 
 ## 5. Set up Collective Access
 1. Enter the vic-ca directory with ```cd /opt/vic-ca/```
@@ -41,9 +41,12 @@ MySQL is last because it'll ask for a password. We use 'root' by default._
   * ```_CA_ALLOW_DRAG_AND_DROP_PROFILE_UPLOAD_IN_INSTALLER_```  =>  ```true```
   * ```_CA_ENABLE_DEBUG_OUTPUT_```  =>  ```true```
 4. Give write permissions to all users on the following directories:
+Either individually:
   * ```sudo chmod a+w app/tmp```
   * ```sudo chmod a+w vendor/ezyang/htmlpurifier/library/HTMLPurifier/DefinitionCache```
   * ```sudo chmod a+w media```
+Or in bulk:
+  * ```sudo chmod a+w app/tmp && sudo chmod a+w vendor/ezyang/htmlpurifier/library/HTMLPurifier/DefinitionCache``` && sudo chmod a+w media```
 5. Link the www directory to the vic-ca directory with the following:
   * ```sudo ln -s /opt/vic-ca/ /var/www/html/ca15```
 6. Ensure you can load Collective Access at the url ```http://<your-ip>/ca15/```
