@@ -1,4 +1,4 @@
-# 1. Install dependencies
+## 1. Install dependencies
 ### Either batch install:
 ```cd / && sudo apt-get update && sudo apt-get install apache2 php5 mysql-client-core-5.5 GraphicsMagick ImageMagick exiftool && sudo apt-get install mysql-server-5.5```
 MySQL is last because it'll ask for a password. We use 'root' by default._
