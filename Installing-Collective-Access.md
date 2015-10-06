@@ -6,14 +6,14 @@ MySQL is last because it'll ask for a password. We use 'root' by default._
 1. SSH into the server and navigate to the root directory with ```cd /```
 2. ```sudo apt-get update```
 3. ```sudo apt-get install apache2```
-3. ```sudo apt-get install php5```
-4. ```sudo apt-get install mysql-client-core-5.5```
-5. ```sudo apt-get install php5-mysql```
-6. ```sudo apt-get install mysql-server-5.5``` and choose the password "root"
-7. ```sudo apt-get install GraphicsMagick```
-8. ```sudo apt-get install ImageMagick```
-9. ```sudo apt-get install exiftool```
-10. ```sudo apt-get install git```
+4. ```sudo apt-get install php5```
+5. ```sudo apt-get install mysql-client-core-5.5```
+6. ```sudo apt-get install php5-mysql```
+7. ```sudo apt-get install mysql-server-5.5``` and choose the password "root"
+8. ```sudo apt-get install GraphicsMagick```
+9. ```sudo apt-get install ImageMagick```
+10. ```sudo apt-get install exiftool```
+11. ```sudo apt-get install git```
 
 ## 2. Set up the database
 1. Enter the database with ```mysql -u root -p``` and password "root"
