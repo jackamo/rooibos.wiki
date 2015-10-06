@@ -26,8 +26,8 @@ MySQL is last because it'll ask for a password. We use 'root' by default._
 4. Set the value of ```memory_limit``` to ```-1``` (no limit)
 
 ## 4. Clone the repository to ```/opt/```
-1. Navigate to the opt directory with ```cd /opt/```
-2. Clone the repository: ```sudo git clone https://github.com/collectiveaccess/providence.git vic-ca```
+1. Change current directory and clone:
+  * ```cd /opt/ && sudo git clone https://github.com/collectiveaccess/providence.git vic-ca```
 
 ## 5. Set up Collective Access
 1. Enter the vic-ca directory with ```cd /opt/vic-ca/```
