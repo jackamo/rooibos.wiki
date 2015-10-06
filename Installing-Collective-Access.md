@@ -18,6 +18,7 @@ MySQL is last because it'll ask for a password. We use 'root' by default._
 2. Create the database with ```create database collectiveaccess;```
 3. Call ```show databases;``` and ensure that the collectiveaccess database is now listed
 4. Grant privileges to the user with ```grant all on collectiveaccess.* to 'ca_user'@'localhost' identified by 'ca_password';```
+5. Exit MySQL with ```exit```
 
 ## 3. Set up PHP
 1. Open the php.ini file in a text editor, e.g. ```sudo nano /etc/php5/cli/php.ini```
